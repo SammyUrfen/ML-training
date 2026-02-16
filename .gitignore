@@ -23,3 +23,9 @@ venv/
 # Data caches and outputs
 *.h5
 *.npy
+
+# Raw/preprocessed CSV dumps too large for GitHub
+satistella/train.csv
+satistella/train_preprocessed.csv
+satistella/train_split.csv
+satistella/test_preprocessed.csv
