@@ -1,0 +1,123 @@
+Column,Type,Values
+ID,64-bit integer,N/A
+TARGET,64-bit integer,N/A
+NAME_CONTRACT_TYPE,String,"Cash loans, Revolving loans"
+CODE_GENDER,String,"F, M, XNA"
+FLAG_OWN_CAR,String,"N, Y"
+FLAG_OWN_REALTY,String,"Y, N"
+CNT_CHILDREN,64-bit integer,N/A
+AMT_INCOME_TOTAL,64-bit float,N/A
+AMT_CREDIT,64-bit float,N/A
+AMT_ANNUITY,64-bit float,N/A
+AMT_GOODS_PRICE,64-bit float,N/A
+NAME_TYPE_SUITE,String,"Unaccompanied, Children, Family, Spouse, partner, Other_B, Other_A, Group of people"
+NAME_INCOME_TYPE,String,"Working, Commercial associate, State servant, Pensioner, Unemployed, Student, Maternity leave, Businessman"
+NAME_EDUCATION_TYPE,String,"Secondary / secondary special, Higher education, Incomplete higher, Lower secondary, Academic degree"
+NAME_FAMILY_STATUS,String,"Married, Civil marriage, Single / not married, Widow, Separated, Unknown"
+NAME_HOUSING_TYPE,String,"House / apartment, Municipal apartment, With parents, Rented apartment, Office apartment, Co-op apartment"
+REGION_POPULATION_RELATIVE,64-bit float,N/A
+DAYS_BIRTH,64-bit integer,N/A
+DAYS_EMPLOYED,64-bit integer,N/A
+DAYS_REGISTRATION,64-bit float,N/A
+DAYS_ID_PUBLISH,64-bit integer,N/A
+OWN_CAR_AGE,64-bit float,N/A
+FLAG_MOBIL,64-bit integer,N/A
+FLAG_EMP_PHONE,64-bit integer,N/A
+FLAG_WORK_PHONE,64-bit integer,N/A
+FLAG_CONT_MOBILE,64-bit integer,N/A
+FLAG_PHONE,64-bit integer,N/A
+FLAG_EMAIL,64-bit integer,N/A
+OCCUPATION_TYPE,String,"Laborers, Sales staff, Realty agents, Accountants, Core staff, Waiters/barmen staff, Drivers, Medicine staff, High skill tech staff, Secretaries, Low-skill Laborers, Managers, Cooking staff, Private service staff, Security staff, IT staff, Cleaning staff, HR staff"
+CNT_FAM_MEMBERS,64-bit float,N/A
+REGION_RATING_CLIENT,64-bit integer,N/A
+REGION_RATING_CLIENT_W_CITY,64-bit integer,N/A
+WEEKDAY_APPR_PROCESS_START,String,"WEDNESDAY, MONDAY, TUESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY"
+HOUR_APPR_PROCESS_START,64-bit integer,N/A
+REG_REGION_NOT_LIVE_REGION,64-bit integer,N/A
+REG_REGION_NOT_WORK_REGION,64-bit integer,N/A
+LIVE_REGION_NOT_WORK_REGION,64-bit integer,N/A
+REG_CITY_NOT_LIVE_CITY,64-bit integer,N/A
+REG_CITY_NOT_WORK_CITY,64-bit integer,N/A
+LIVE_CITY_NOT_WORK_CITY,64-bit integer,N/A
+ORGANIZATION_TYPE,String,"Business Entity Type 3, Self-employed, Medicine, Electricity, Restaurant, Government, Security Ministries, Business Entity Type 2, Kindergarten, XNA, Industry: type 9, Business Entity Type 1, Construction, Other, School, Trade: type 7, Trade: type 3, Industry: type 5, Trade: type 6, Security, Police, Industry: type 7, Services, Postal, Trade: type 2, Industry: type 11, Industry: type 3, Housing, Military, Transport: type 4, Legal Services, Agriculture, Trade: type 1, Transport: type 2, Industry: type 1, Transport: type 3, Bank, Realtor, Hotel, Industry: type 2, University, Insurance, Religion, Emergency, Industry: type 12, Industry: type 4, Culture, Telecom, Mobile, Advertising, Industry: type 10, Industry: type 6, Transport: type 1, Cleaning, Industry: type 13, Trade: type 5, Trade: type 4, Industry: type 8"
+EXT_SOURCE_1,64-bit float,N/A
+EXT_SOURCE_2,64-bit float,N/A
+EXT_SOURCE_3,64-bit float,N/A
+APARTMENTS_AVG,64-bit float,N/A
+BASEMENTAREA_AVG,64-bit float,N/A
+YEARS_BEGINEXPLUATATION_AVG,64-bit float,N/A
+YEARS_BUILD_AVG,64-bit float,N/A
+COMMONAREA_AVG,64-bit float,N/A
+ELEVATORS_AVG,64-bit float,N/A
+ENTRANCES_AVG,64-bit float,N/A
+FLOORSMAX_AVG,64-bit float,N/A
+FLOORSMIN_AVG,64-bit float,N/A
+LANDAREA_AVG,64-bit float,N/A
+LIVINGAPARTMENTS_AVG,64-bit float,N/A
+LIVINGAREA_AVG,64-bit float,N/A
+NONLIVINGAPARTMENTS_AVG,64-bit float,N/A
+NONLIVINGAREA_AVG,64-bit float,N/A
+APARTMENTS_MODE,64-bit float,N/A
+BASEMENTAREA_MODE,64-bit float,N/A
+YEARS_BEGINEXPLUATATION_MODE,64-bit float,N/A
+YEARS_BUILD_MODE,64-bit float,N/A
+COMMONAREA_MODE,64-bit float,N/A
+ELEVATORS_MODE,64-bit float,N/A
+ENTRANCES_MODE,64-bit float,N/A
+FLOORSMAX_MODE,64-bit float,N/A
+FLOORSMIN_MODE,64-bit float,N/A
+LANDAREA_MODE,64-bit float,N/A
+LIVINGAPARTMENTS_MODE,64-bit float,N/A
+LIVINGAREA_MODE,64-bit float,N/A
+NONLIVINGAPARTMENTS_MODE,64-bit float,N/A
+NONLIVINGAREA_MODE,64-bit float,N/A
+APARTMENTS_MEDI,64-bit float,N/A
+BASEMENTAREA_MEDI,64-bit float,N/A
+YEARS_BEGINEXPLUATATION_MEDI,64-bit float,N/A
+YEARS_BUILD_MEDI,64-bit float,N/A
+COMMONAREA_MEDI,64-bit float,N/A
+ELEVATORS_MEDI,64-bit float,N/A
+ENTRANCES_MEDI,64-bit float,N/A
+FLOORSMAX_MEDI,64-bit float,N/A
+FLOORSMIN_MEDI,64-bit float,N/A
+LANDAREA_MEDI,64-bit float,N/A
+LIVINGAPARTMENTS_MEDI,64-bit float,N/A
+LIVINGAREA_MEDI,64-bit float,N/A
+NONLIVINGAPARTMENTS_MEDI,64-bit float,N/A
+NONLIVINGAREA_MEDI,64-bit float,N/A
+FONDKAPREMONT_MODE,String,"reg oper spec account, reg oper account, not specified, org spec account"
+HOUSETYPE_MODE,String,"block of flats, specific housing, terraced house"
+TOTALAREA_MODE,64-bit float,N/A
+WALLSMATERIAL_MODE,String,"Panel, Stone, brick, Block, Monolithic, Wooden, Others, Mixed"
+EMERGENCYSTATE_MODE,String,"No, Yes"
+OBS_30_CNT_SOCIAL_CIRCLE,64-bit float,N/A
+DEF_30_CNT_SOCIAL_CIRCLE,64-bit float,N/A
+OBS_60_CNT_SOCIAL_CIRCLE,64-bit float,N/A
+DEF_60_CNT_SOCIAL_CIRCLE,64-bit float,N/A
+DAYS_LAST_PHONE_CHANGE,64-bit float,N/A
+FLAG_DOCUMENT_2,64-bit integer,N/A
+FLAG_DOCUMENT_3,64-bit integer,N/A
+FLAG_DOCUMENT_4,64-bit integer,N/A
+FLAG_DOCUMENT_5,64-bit integer,N/A
+FLAG_DOCUMENT_6,64-bit integer,N/A
+FLAG_DOCUMENT_7,64-bit integer,N/A
+FLAG_DOCUMENT_8,64-bit integer,N/A
+FLAG_DOCUMENT_9,64-bit integer,N/A
+FLAG_DOCUMENT_10,64-bit integer,N/A
+FLAG_DOCUMENT_11,64-bit integer,N/A
+FLAG_DOCUMENT_12,64-bit integer,N/A
+FLAG_DOCUMENT_13,64-bit integer,N/A
+FLAG_DOCUMENT_14,64-bit integer,N/A
+FLAG_DOCUMENT_15,64-bit integer,N/A
+FLAG_DOCUMENT_16,64-bit integer,N/A
+FLAG_DOCUMENT_17,64-bit integer,N/A
+FLAG_DOCUMENT_18,64-bit integer,N/A
+FLAG_DOCUMENT_19,64-bit integer,N/A
+FLAG_DOCUMENT_20,64-bit integer,N/A
+FLAG_DOCUMENT_21,64-bit integer,N/A
+AMT_REQ_CREDIT_BUREAU_HOUR,64-bit float,N/A
+AMT_REQ_CREDIT_BUREAU_DAY,64-bit float,N/A
+AMT_REQ_CREDIT_BUREAU_WEEK,64-bit float,N/A
+AMT_REQ_CREDIT_BUREAU_MON,64-bit float,N/A
+AMT_REQ_CREDIT_BUREAU_QRT,64-bit float,N/A
+AMT_REQ_CREDIT_BUREAU_YEAR,64-bit float,N/A

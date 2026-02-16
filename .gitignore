@@ -1,0 +1,25 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+env/
+venv/
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+*.log
+
+# Data caches and outputs
+*.h5
+*.npy
